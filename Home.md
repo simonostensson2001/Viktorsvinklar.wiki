@@ -34,11 +34,14 @@ Mitt netbios namn VIKTOR
 * Tryck sedan nästa igen.
 * Tryck sedan på installera.
 * När installationen är klar ska du göra servern till en domänkontrollant.
-* När du har kommit till distributionkonfiguration ska du välja ny sko, välj ett namn för skogen och tryck nästa.
+* När du har kommit till distributionkonfiguration ska du välja ny skog, välj ett namn för skogen och tryck nästa.
 * Välj senaste versionen de båda funktionsnivåerna och ta bort dns funktionen och sedan välj ett lösenord.
 * Sen ska du komma till netbios namn där du får ett förslag på ett namn, men det går att ändra och sen tryck nästa.
 * På nästa sida ska du bara trycka nästa om du inte vill själv bestämma vart filerna ska vara.
 * Tryck sedan nästa.
 * Tryck sen nästa.
 * Tryck sedan installera.
-* 
+* Servern ska nu startas om
+* När server har startas om gå in på serverhanteraren och gå på hantera och sedan användare och datorer och sedan högerklicka, och välj "Nytt" och sedan organisationsenhet, välj sedan namn till organisationsenheten Tex Umeå.
+* Sedan så går du in i "Umeå" och tryck på nytt och sedan välj grupp och skapa olika grupper Tex Chef, Arkitekt etc.
+* Sen så trycker du på nytt igen och väljer användare och skapa en användare och sedan lägg till användaren i gruppen.
